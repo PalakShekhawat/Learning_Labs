@@ -5,3 +5,13 @@ Occurs when there is no security system checking the files being uploaded.
 2. `mail()` function
 3. 
 ## Chakro
+It is a tool to evade disable_functions and open_basedir.<br>
+Github:`https://github.com/TarlogicSecurity/Chankro`,the README contains instructions to clone and use it.
+
+
+
+
+
+
+
+#### Note: All the challenges of TryHackMe require OPENVPN to access the machines.
